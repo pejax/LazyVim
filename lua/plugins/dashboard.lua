@@ -5,9 +5,9 @@ return {
       preset = {
         keys = {
           -- Dotfiles
-          { icon = " ", key = "a", desc = ".aliases", action = ":e $HOME/.aliases" },
-          { icon = " ", key = "e", desc = ".environment", action = ":e $HOME/.environment" },
-          { icon = " ", key = "n", desc = ".navigation", action = ":e $HOME/.navigation" },
+          { icon = " ", key = "a", desc = "aliases", action = ":e $HOME/.config/zsh/aliases.zsh" },
+          { icon = " ", key = "e", desc = "environment", action = ":e $HOME/.config/zsh/.zshenv" },
+          { icon = " ", key = "n", desc = "navigation", action = ":e $HOME/.config/zsh/navigation.zsh" },
           { icon = " ", key = "N", desc = "New file", action = ":ene | startinsert" },
           -- LazyVim
           { icon = "󰒲 ", key = "l", desc = "Lazy", action = ":Lazy", enabled = package.loaded.lazy ~= nil },
