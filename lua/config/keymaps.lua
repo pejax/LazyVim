@@ -81,12 +81,5 @@ wk.add({
     { "<localleader>m", group = "Markdown" },
     { "<localleader>mp", "<Plug>MarkdownPreviewToggle<cr>", desc = "Preview" },
     { "<localleader>mr", "<cmd>FixMarkdown<cr>", desc = "Replace trailing spaces" },
-    { "<localleader>a", group = "Apps" },
-    { "<localleader>ac", "<cmd> lua require('config.apps').colorpicker()<cr>", desc = "Color Picker" },
-    { "<localleader>ad", "<cmd> lua require('config.apps').git_difftool()<cr>", desc = "Git Difftool" },
-    { "<localleader>am", "<cmd> lua require('config.apps').sublime_merge()<cr>", desc = "Sublime Merge" },
-    { "<localleader>at", "<cmd> lua require('config.apps').sublime_text()<cr>", desc = "Sublime Text" },
   },
 })
-
--- Read Shell Template with optargs

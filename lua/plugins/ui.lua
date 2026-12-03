@@ -5,30 +5,17 @@
 -- "LazyVim/LazyVim" (Load colorscheme)
 
 return {
-  -- Add Colorschemes
+  -- Add Colorschemes and persistence
   {
     "pejax/vim-colorschemes",
     url = "git@github.com:pejax/vim-colorschemes",
   },
-
-  -- IntelliJ colorscheme
-  {
-    "vermdeep/darcula_dark.nvim",
-  },
-  {
-    "rktjmp/lush.nvim",
-    dependencies = {
-      "vermdeep/darcula_dark.nvim"
-    },
-  },
-
-  -- Add Color Picker persistence
   {
     "pejax/colorscheme-persist.nvim",
     url = "git@github.com:pejax/colorscheme-persist.nvim",
   },
 
-  -- Configure LazyVim to load colorscheme from NVIM_COLORSCHEME environment variable
+  -- Load colorscheme from NVIM_COLORSCHEME environment variable
   {
     "LazyVim/LazyVim",
     init = function(plug)
